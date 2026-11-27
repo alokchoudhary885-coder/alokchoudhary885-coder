@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08080D"/>
+      <stop offset="50%" stop-color="#0F0D1F"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+
+    <!-- Node Glow Gradients -->
+    <radialGradient id="centerCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="40%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#08080D" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldBubble" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F3E5AB"/>
+      <stop offset="40%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#443000"/>
+    </radialGradient>
+
+    <radialGradient id="violetBubble" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="40%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#2E1065"/>
+    </radialGradient>
+
+    <!-- Filter -->
+    <filter id="softGlowNode" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .bubble-txt {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #FFFFFF;
+      text-anchor: middle;
+    }
+    .group-hdr {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .orbit-ellipse {
+      fill: none;
+      stroke-dasharray: 5 5;
+      opacity: 0.2;
+    }
+    .float-node {
+      animation: floatNode 4s ease-in-out infinite alternate;
+    }
+    @keyframes floatNode {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-5px); }
+    }
+  </style>
+
+  <!-- Deep Canvas -->
+  <rect width="1000" height="480" rx="14" fill="url(#spaceBg)"/>
+
+  <!-- Orbital Rings -->
+  <ellipse cx="500" cy="240" rx="430" ry="190" stroke="#8B5CF6" stroke-width="1" class="orbit-ellipse"/>
+  <ellipse cx="500" cy="240" rx="270" ry="120" stroke="#D4AF37" stroke-width="1" class="orbit-ellipse"/>
+
+  <!-- Central Core: CODEBYALOK -->
+  <g transform="translate(500, 240)">
+    <circle cx="0" cy="0" r="70" fill="url(#centerCore)"/>
+    <circle cx="0" cy="0" r="48" fill="#121022" stroke="#D4AF37" stroke-width="2"/>
+    <circle cx="0" cy="0" r="42" fill="#191630" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="0" y="-6" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" font-weight="900" fill="#D4AF37" letter-spacing="2">CODEBYALOK</text>
+    <text x="0" y="8" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="8" font-weight="700" fill="#F5F5F7" letter-spacing="1">ENGINEERING</text>
+    <text x="0" y="20" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="8" font-weight="600" fill="#C084FC" letter-spacing="1">PORTFOLIO</text>
+  </g>
+
+  <!-- ================= LEFT CLUSTER: CORE FULL STACK ================= -->
+  <g transform="translate(190, 40)">
+    <rect x="-140" y="-14" width="280" height="28" rx="14" fill="#131024" stroke="#D4AF37" stroke-width="1"/>
+    <text x="0" y="4" text-anchor="middle" class="group-hdr" fill="#F3E5AB">✦ FULL STACK &amp; CORE TECH ✦</text>
+  </g>
+
+  <!-- React.js -->
+  <g transform="translate(140, 115)" class="float-node">
+    <circle cx="0" cy="0" r="30" fill="#100F22" stroke="#D4AF37" stroke-width="1.5" filter="url(#softGlowNode)"/>
+    <circle cx="0" cy="0" r="24" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">React.js</text>
+  </g>
+
+  <!-- Node.js -->
+  <g transform="translate(250, 95)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Node.js</text>
+  </g>
+
+  <!-- Express.js -->
+  <g transform="translate(235, 165)" class="float-node">
+    <circle cx="0" cy="0" r="26" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="20" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Express</text>
+  </g>
+
+  <!-- MongoDB -->
+  <g transform="translate(90, 205)" class="float-node">
+    <circle cx="0" cy="0" r="30" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="24" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">MongoDB</text>
+  </g>
+
+  <!-- Three.js & GSAP -->
+  <g transform="translate(170, 255)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Three.js</text>
+  </g>
+
+  <!-- Tailwind CSS -->
+  <g transform="translate(85, 305)" class="float-node">
+    <circle cx="0" cy="0" r="27" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="21" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Tailwind</text>
+  </g>
+
+  <!-- REST APIs / JWT -->
+  <g transform="translate(175, 355)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">REST APIs</text>
+  </g>
+
+  <!-- MySQL & PostgreSQL -->
+  <g transform="translate(275, 320)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#goldBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">PostgreSQL</text>
+  </g>
+
+  <!-- ================= TOP CLUSTER: CORE LANGUAGES ================= -->
+  <g transform="translate(500, 40)">
+    <rect x="-105" y="-14" width="210" height="28" rx="14" fill="#131024" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="0" y="4" text-anchor="middle" class="group-hdr" fill="#C084FC">⚡ CORE LANGUAGES ⚡</text>
+  </g>
+
+  <!-- Java (150+ DSA) -->
+  <g transform="translate(425, 105)" class="float-node">
+    <circle cx="0" cy="0" r="30" fill="#100F22" stroke="#D4AF37" stroke-width="1.8" filter="url(#softGlowNode)"/>
+    <circle cx="0" cy="0" r="24" fill="url(#goldBubble)" opacity="0.3"/>
+    <text x="0" y="-1" class="bubble-txt">Java</text>
+    <text x="0" y="11" font-family="-apple-system, sans-serif" font-size="8" font-weight="700" fill="#D4AF37" text-anchor="middle">150+ DSA</text>
+  </g>
+
+  <!-- C++ / C -->
+  <g transform="translate(575, 105)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#violetBubble)" opacity="0.2"/>
+    <text x="0" y="4" class="bubble-txt">C++ / C</text>
+  </g>
+
+  <!-- ================= RIGHT CLUSTER: DATA SCIENCE & AI/ML (CURRENTLY LEARNING) ================= -->
+  <g transform="translate(810, 40)">
+    <rect x="-155" y="-14" width="310" height="28" rx="14" fill="#131024" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="0" y="4" text-anchor="middle" class="group-hdr" fill="#C084FC">✦ DATA SCIENCE &amp; AI (LEARNING) ✦</text>
+  </g>
+
+  <!-- Python (Intermediate) -->
+  <g transform="translate(710, 115)" class="float-node">
+    <circle cx="0" cy="0" r="32" fill="#100F22" stroke="#D4AF37" stroke-width="1.8" filter="url(#softGlowNode)"/>
+    <circle cx="0" cy="0" r="26" fill="url(#goldBubble)" opacity="0.3"/>
+    <text x="0" y="-1" class="bubble-txt">Python</text>
+    <text x="0" y="11" font-family="-apple-system, sans-serif" font-size="8" font-weight="700" fill="#F3E5AB" text-anchor="middle">Intermediate</text>
+  </g>
+
+  <!-- Pandas -->
+  <g transform="translate(830, 100)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Pandas</text>
+  </g>
+
+  <!-- NumPy -->
+  <g transform="translate(925, 145)" class="float-node">
+    <circle cx="0" cy="0" r="26" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="20" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">NumPy</text>
+  </g>
+
+  <!-- Matplotlib & Seaborn -->
+  <g transform="translate(760, 195)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Matplotlib</text>
+  </g>
+
+  <!-- SQL & Statistics -->
+  <g transform="translate(875, 220)" class="float-node">
+    <circle cx="0" cy="0" r="29" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="23" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">SQL &amp; Stats</text>
+  </g>
+
+  <!-- Machine Learning -->
+  <g transform="translate(740, 290)" class="float-node">
+    <circle cx="0" cy="0" r="30" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="0" cy="0" r="24" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="-1" class="bubble-txt">ML</text>
+    <text x="0" y="11" font-family="-apple-system, sans-serif" font-size="7" font-weight="600" fill="#C084FC" text-anchor="middle">Learning</text>
+  </g>
+
+  <!-- Excel & Jupyter -->
+  <g transform="translate(850, 315)" class="float-node">
+    <circle cx="0" cy="0" r="28" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Jupyter</text>
+  </g>
+
+  <g transform="translate(930, 275)" class="float-node">
+    <circle cx="0" cy="0" r="25" fill="#100F22" stroke="#8B5CF6" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="19" fill="url(#violetBubble)" opacity="0.25"/>
+    <text x="0" y="4" class="bubble-txt">Excel</text>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="998" height="478" rx="13" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.5"/>
+</svg>

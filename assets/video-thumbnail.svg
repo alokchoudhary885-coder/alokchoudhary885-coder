@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vidBgClean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08080D"/>
+      <stop offset="50%" stop-color="#121022"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+
+    <linearGradient id="goldClean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E5AB"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+
+    <radialGradient id="btnGlowClean" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#08080D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-weight: 800;
+      letter-spacing: 3px;
+      fill: #F5F5F7;
+      font-size: 17px;
+    }
+    .sub-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      fill: #D4AF37;
+      font-size: 12px;
+    }
+    .pulse-btn {
+      animation: pulseBtn 3s infinite ease-in-out;
+      transform-origin: 400px 190px;
+    }
+    @keyframes pulseBtn {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+  </style>
+
+  <!-- Frame Background -->
+  <rect width="800" height="420" rx="12" fill="url(#vidBgClean)"/>
+
+  <!-- High-Tech Ambient Grid -->
+  <g opacity="0.07" stroke="#D4AF37" stroke-width="1">
+    <line x1="40" y1="0" x2="40" y2="420"/>
+    <line x1="760" y1="0" x2="760" y2="420"/>
+    <line x1="0" y1="50" x2="800" y2="50"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+  </g>
+
+  <!-- Corner Brackets -->
+  <path d="M 25 45 L 25 25 L 45 25" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 775 45 L 775 25 L 755 25" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 25 375 L 25 395 L 45 395" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+  <path d="M 775 375 L 775 395 L 755 395" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+
+  <!-- Top Status Indicator -->
+  <g transform="translate(35, 32)">
+    <circle cx="8" cy="8" r="4" fill="#EF4444"/>
+    <text x="20" y="12" font-family="-apple-system, sans-serif" font-size="10" font-weight="700" fill="#EF4444" letter-spacing="1.5">VIDEO INTRODUCTION</text>
+  </g>
+
+  <!-- 3D Play Button -->
+  <g class="pulse-btn">
+    <circle cx="400" cy="190" r="60" fill="url(#btnGlowClean)"/>
+    <circle cx="400" cy="190" r="46" fill="#131122" stroke="#D4AF37" stroke-width="2"/>
+    <circle cx="400" cy="190" r="40" fill="#1A182F" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <circle cx="400" cy="190" r="32" fill="url(#goldClean)"/>
+    <polygon points="393,178 413,190 393,202" fill="#08080D"/>
+  </g>
+
+  <!-- Titles -->
+  <text x="400" y="305" text-anchor="middle" class="title-text">MEET THE DEVELOPER // ALOK KUMAR CHOUDHARY</text>
+  <text x="400" y="332" text-anchor="middle" class="sub-text">Full Stack Developer | Data Science Enthusiast | Aspiring AI/ML Engineer</text>
+
+  <!-- Bottom CTA Badge -->
+  <g transform="translate(290, 355)">
+    <rect x="0" y="0" width="220" height="24" rx="12" fill="#141224" stroke="#D4AF37" stroke-width="0.8"/>
+    <text x="110" y="16" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#F3E5AB" letter-spacing="1">▶ CLICK TO WATCH VIDEO</text>
+  </g>
+
+  <!-- Luxury Outer Border -->
+  <rect x="1" y="1" width="798" height="418" rx="11" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity="0.7"/>
+</svg>

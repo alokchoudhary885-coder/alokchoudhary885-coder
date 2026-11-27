@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="footerBgClean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08080D"/>
+      <stop offset="50%" stop-color="#110F20"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+
+    <!-- Wave Gradients -->
+    <linearGradient id="goldWaveClean" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F3E5AB" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#AA771C" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="violetWaveClean" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1000" height="110" rx="12" fill="url(#footerBgClean)"/>
+
+  <!-- Wave Lines -->
+  <path d="M 0 35 Q 250 15, 500 35 T 1000 35" fill="none" stroke="url(#goldWaveClean)" stroke-width="1.5"/>
+  <path d="M 0 45 Q 250 70, 500 45 T 1000 45" fill="none" stroke="url(#violetWaveClean)" stroke-width="1.5"/>
+
+  <!-- Centered Branding -->
+  <g transform="translate(500, 60)">
+    <text x="0" y="-8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="900" fill="#D4AF37" letter-spacing="3">CODEBYALOK</text>
+    <text x="0" y="14" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#F5F5F7" letter-spacing="1.5">Alok Kumar Choudhary • GitHub Profile</text>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="998" height="108" rx="11" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+</svg>

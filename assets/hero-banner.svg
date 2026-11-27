@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08080D"/>
+      <stop offset="50%" stop-color="#100F1F"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+
+    <!-- Champagne Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E5AB"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+
+    <!-- Subtle Violet Gradient -->
+    <linearGradient id="violetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <!-- Luxury Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="40%" stop-color="#8B5CF6" stop-opacity="0.4"/>
+      <stop offset="70%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="ambientViolet" cx="15%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#08080D" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ambientGold" cx="85%" cy="65%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#08080D" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Glow Filter -->
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .brand-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      fill: url(#goldGrad);
+      letter-spacing: 6px;
+      font-weight: 900;
+    }
+    .author-name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      fill: #F5F5F7;
+      letter-spacing: 3px;
+      font-weight: 600;
+      font-size: 18px;
+    }
+    .headline-pill {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .badge-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      fill: #D4AF37;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+    }
+    .particle {
+      animation: floatP 5s ease-in-out infinite alternate;
+    }
+    @keyframes floatP {
+      0% { transform: translateY(0px); opacity: 0.3; }
+      100% { transform: translateY(-8px); opacity: 0.7; }
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="1000" height="280" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1000" height="280" rx="14" fill="url(#ambientViolet)"/>
+  <rect width="1000" height="280" rx="14" fill="url(#ambientGold)"/>
+
+  <!-- Minimal Tech Grid -->
+  <g opacity="0.06" stroke="#D4AF37" stroke-width="1">
+    <line x1="0" y1="50" x2="1000" y2="50"/>
+    <line x1="0" y1="110" x2="1000" y2="110"/>
+    <line x1="0" y1="170" x2="1000" y2="170"/>
+    <line x1="0" y1="230" x2="1000" y2="230"/>
+    <line x1="200" y1="0" x2="200" y2="280"/>
+    <line x1="500" y1="0" x2="500" y2="280"/>
+    <line x1="800" y1="0" x2="800" y2="280"/>
+  </g>
+
+  <!-- Subtle Particles -->
+  <g class="particle">
+    <circle cx="140" cy="65" r="2" fill="#D4AF37"/>
+    <circle cx="310" cy="210" r="1.5" fill="#8B5CF6"/>
+    <circle cx="720" cy="70" r="2" fill="#D4AF37"/>
+    <circle cx="860" cy="190" r="2" fill="#C084FC"/>
+    <circle cx="530" cy="45" r="1.5" fill="#F3E5AB"/>
+  </g>
+
+  <!-- Corner Brackets -->
+  <path d="M 22 40 L 22 22 L 40 22" fill="none" stroke="#D4AF37" stroke-width="2" opacity="0.8"/>
+  <path d="M 978 40 L 978 22 L 960 22" fill="none" stroke="#D4AF37" stroke-width="2" opacity="0.8"/>
+  <path d="M 22 240 L 22 258 L 40 258" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.8"/>
+  <path d="M 978 240 L 978 258 L 960 258" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.8"/>
+
+  <!-- Brand Pill -->
+  <g transform="translate(380, 26)">
+    <rect x="0" y="0" width="240" height="24" rx="12" fill="#121020" stroke="#D4AF37" stroke-width="1"/>
+    <text x="120" y="16" text-anchor="middle" class="badge-label">✦ GITHUB PROFILE ✦</text>
+  </g>
+
+  <!-- CODEBYALOK Title -->
+  <text x="500" y="108" text-anchor="middle" font-size="46" class="brand-title" filter="url(#goldGlow)">CODEBYALOK</text>
+
+  <!-- Full Name -->
+  <text x="500" y="146" text-anchor="middle" class="author-name">ALOK KUMAR CHOUDHARY</text>
+
+  <!-- Divider Line -->
+  <line x1="320" y1="168" x2="680" y2="168" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <circle cx="500" cy="168" r="3" fill="#D4AF37"/>
+
+  <!-- Professional Identity Pill Row -->
+  <g transform="translate(75, 196)">
+    <!-- Full Stack Dev -->
+    <rect x="0" y="0" width="195" height="32" rx="6" fill="#110F22" stroke="#D4AF37" stroke-width="0.9"/>
+    <text x="97" y="20" text-anchor="middle" fill="#F3E5AB" class="headline-pill">Full Stack Developer</text>
+
+    <!-- Data Science -->
+    <rect x="215" y="0" width="205" height="32" rx="6" fill="#110F22" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="317" y="20" text-anchor="middle" fill="#C084FC" class="headline-pill">Data Science Enthusiast</text>
+
+    <!-- AI/ML -->
+    <rect x="440" y="0" width="205" height="32" rx="6" fill="#110F22" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="542" y="20" text-anchor="middle" fill="#C084FC" class="headline-pill">Aspiring AI/ML Engineer</text>
+
+    <!-- B.Tech CSE -->
+    <rect x="665" y="0" width="185" height="32" rx="6" fill="#110F22" stroke="#D4AF37" stroke-width="0.9"/>
+    <text x="757" y="20" text-anchor="middle" fill="#F3E5AB" class="headline-pill">B.Tech CSE Student</text>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="998" height="278" rx="13" fill="none" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>
