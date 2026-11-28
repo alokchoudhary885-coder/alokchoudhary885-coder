@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 108" width="112" height="108">
+  <defs>
+    <linearGradient id="bg_java" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#090911"/>
+    </linearGradient>
+    <radialGradient id="orb_java" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#272442"/>
+      <stop offset="70%" stop-color="#111022"/>
+      <stop offset="100%" stop-color="#08080E"/>
+    </radialGradient>
+    <radialGradient id="halo_java" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090911" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="108" height="104" rx="12" fill="url(#bg_java)" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+  <circle cx="56" cy="40" r="32" fill="url(#halo_java)"/>
+  <circle cx="56" cy="40" r="24" fill="url(#orb_java)" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.85"/>
+  <g transform="translate(56, 40)">
+    <path d="M-8,1 L8,1 L6,11 L-6,11 Z" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M7.5,3 A3.5,3.5 0 0,1 7.5,9" fill="none" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M-3,-3 Q-5,-8 -1,-12 M3,-3 Q1,-8 5,-12" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="13.5" rx="11" ry="2" fill="none" stroke="#60A5FA" stroke-width="1.5"/></g>
+  <ellipse cx="49" cy="30" rx="12" ry="6" transform="rotate(-24 49 30)" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="56" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">Java</text>
+  <text x="56" y="97" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#D4AF37">150+ DSA</text>
+</svg>

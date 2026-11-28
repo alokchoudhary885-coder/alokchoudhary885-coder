@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 108" width="112" height="108">
+  <defs>
+    <linearGradient id="bg_jupyter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#090911"/>
+    </linearGradient>
+    <radialGradient id="orb_jupyter" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#272442"/>
+      <stop offset="70%" stop-color="#111022"/>
+      <stop offset="100%" stop-color="#08080E"/>
+    </radialGradient>
+    <radialGradient id="halo_jupyter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090911" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="108" height="104" rx="12" fill="url(#bg_jupyter)" stroke="#8B5CF6" stroke-width="1.1" stroke-opacity="0.65"/>
+  <circle cx="56" cy="40" r="32" fill="url(#halo_jupyter)"/>
+  <circle cx="56" cy="40" r="24" fill="url(#orb_jupyter)" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.85"/>
+  <g transform="translate(56, 40)">
+    <ellipse cx="0" cy="0" rx="13" ry="6" transform="rotate(-18)" fill="none" stroke="#F37626" stroke-width="2.4"/>
+    <circle cx="-9" cy="-9" r="2.4" fill="#9E9E9E"/>
+    <circle cx="9" cy="-8" r="2" fill="#9E9E9E"/>
+    <circle cx="8" cy="10" r="2.7" fill="#9E9E9E"/></g>
+  <ellipse cx="49" cy="30" rx="12" ry="6" transform="rotate(-24 49 30)" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="56" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">Jupyter</text>
+  <text x="56" y="97" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#C084FC">Learning</text>
+</svg>

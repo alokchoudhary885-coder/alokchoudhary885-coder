@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 108" width="112" height="108">
+  <defs>
+    <linearGradient id="bg_gmail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#090911"/>
+    </linearGradient>
+    <radialGradient id="orb_gmail" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#272442"/>
+      <stop offset="70%" stop-color="#111022"/>
+      <stop offset="100%" stop-color="#08080E"/>
+    </radialGradient>
+    <radialGradient id="halo_gmail" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090911" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="108" height="104" rx="12" fill="url(#bg_gmail)" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+  <circle cx="56" cy="40" r="32" fill="url(#halo_gmail)"/>
+  <circle cx="56" cy="40" r="24" fill="url(#orb_gmail)" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.85"/>
+  <g transform="translate(56, 40)">
+    <rect x="-14" y="-10" width="28" height="20" rx="3" fill="#FFFFFF"/>
+    <path d="M-11,8 L-11,-7 L0,2 L11,-7 L11,8" fill="none" stroke="#EA4335" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="-13" y="-7" width="3.5" height="15" fill="#4285F4"/>
+    <rect x="9.5" y="-7" width="3.5" height="15" fill="#34A853"/></g>
+  <ellipse cx="49" cy="30" rx="12" ry="6" transform="rotate(-24 49 30)" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="56" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">Gmail SMTP</text>
+  
+</svg>

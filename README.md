@@ -35,15 +35,10 @@
   <h3>🎬 MEET THE DEVELOPER</h3>
 </div>
 
-<!-- 
-=====================================================================================
-VIDEO CONFIGURATION:
-Replace '#YOUR_YOUTUBE_VIDEO_URL_HERE' below with your actual YouTube introduction video URL.
-=====================================================================================
--->
+<!-- Replace href with your YouTube video URL when ready -->
 <p align="center">
-  <a href="#YOUR_YOUTUBE_VIDEO_URL_HERE" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/video-thumbnail.svg" alt="Meet The Developer - Alok Kumar Choudhary" width="80%" />
+  <a href="https://alokchoudhary.vercel.app" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/meet-developer.gif" alt="Meet The Developer — Alok Kumar Choudhary Introduction Video" width="85%" />
   </a>
 </p>
 
@@ -65,170 +60,57 @@ Replace '#YOUR_YOUTUBE_VIDEO_URL_HERE' below with your actual YouTube introducti
   <i>Technologies and tools I use to build modern, scalable and interactive applications.</i>
 </p>
 
-<!-- 3D FLOATING SKILL UNIVERSE -->
+<!-- 3D ORBITING TECH UNIVERSE -->
 <p align="center">
-  <img src="./assets/skill-universe.svg" alt="3D Skill Universe - CODEBYALOK" width="100%" />
+  <img src="./assets/skill-universe.gif" alt="3D Orbiting Tech Universe — CODEBYALOK" width="100%" />
 </p>
 
 <br>
 
 #### 🎨 Frontend Development
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React.js"/><br>
-<b>React.js</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/><br>
-<b>JavaScript</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/><br>
-<b>HTML5</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/><br>
-<b>CSS3</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS"/><br>
-<b>Tailwind CSS</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" width="45" height="45" alt="Three.js"/><br>
-<b>Three.js</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://cdn.worldvectorlogo.com/logos/gsap-greensock.svg" width="45" height="45" alt="GSAP"/><br>
-<b>GSAP</b>
-</td>
-</tr>
-</table>
-
-<br>
+<p align="center">
+  <img src="./assets/skills/react.svg" width="102" alt="React.js"/>
+  <img src="./assets/skills/javascript.svg" width="102" alt="JavaScript"/>
+  <img src="./assets/skills/html5.svg" width="102" alt="HTML5"/>
+  <img src="./assets/skills/css3.svg" width="102" alt="CSS3"/>
+  <img src="./assets/skills/tailwind.svg" width="102" alt="Tailwind CSS"/>
+  <img src="./assets/skills/threejs.svg" width="102" alt="Three.js"/>
+  <img src="./assets/skills/gsap.svg" width="102" alt="GSAP"/>
+</p>
 
 #### ⚙️ Backend Development
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/><br>
-<b>Node.js</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45" height="45" alt="Express.js"/><br>
-<b>Express.js</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="45" height="45" alt="REST APIs"/><br>
-<b>REST APIs</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://jwt.io/img/pic_logo.svg" width="45" height="45" alt="JWT Authentication"/><br>
-<b>JWT Auth</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" width="45" height="45" alt="Gmail SMTP"/><br>
-<b>Gmail SMTP</b>
-</td>
-</tr>
-</table>
-
-<br>
+<p align="center">
+  <img src="./assets/skills/nodejs.svg" width="102" alt="Node.js"/>
+  <img src="./assets/skills/express.svg" width="102" alt="Express.js"/>
+  <img src="./assets/skills/restapi.svg" width="102" alt="REST APIs"/>
+  <img src="./assets/skills/jwt.svg" width="102" alt="JWT Authentication"/>
+  <img src="./assets/skills/gmail.svg" width="102" alt="Gmail SMTP"/>
+</p>
 
 #### 🗄️ Database
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB Atlas"/><br>
-<b>MongoDB Atlas</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/><br>
-<b>MySQL</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/><br>
-<b>PostgreSQL</b>
-</td>
-</tr>
-</table>
-
-<br>
+<p align="center">
+  <img src="./assets/skills/mongodb.svg" width="102" alt="MongoDB Atlas"/>
+  <img src="./assets/skills/mysql.svg" width="102" alt="MySQL"/>
+  <img src="./assets/skills/postgresql.svg" width="102" alt="PostgreSQL"/>
+</p>
 
 #### 💻 Programming Languages
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/><br>
-<b>Java</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/><br>
-<b>C++</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/><br>
-<b>C</b>
-</td>
-</tr>
-</table>
-
-<br>
+<p align="center">
+  <img src="./assets/skills/java.svg" width="102" alt="Java"/>
+  <img src="./assets/skills/cpp.svg" width="102" alt="C++"/>
+  <img src="./assets/skills/c.svg" width="102" alt="C"/>
+</p>
 
 #### 🛠️ Tools & Platforms
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/><br>
-<b>Git</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/><br>
-<b>GitHub</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/><br>
-<b>VS Code</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="45" height="45" alt="Postman"/><br>
-<b>Postman</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45" alt="Vercel"/><br>
-<b>Vercel</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/render" width="45" height="45" alt="Render"/><br>
-<b>Render</b>
-</td>
-
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/cloudinary" width="45" height="45" alt="Cloudinary"/><br>
-<b>Cloudinary</b>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/skills/git.svg" width="102" alt="Git"/>
+  <img src="./assets/skills/github.svg" width="102" alt="GitHub"/>
+  <img src="./assets/skills/vscode.svg" width="102" alt="VS Code"/>
+  <img src="./assets/skills/postman.svg" width="102" alt="Postman"/>
+  <img src="./assets/skills/vercel.svg" width="102" alt="Vercel"/>
+  <img src="./assets/skills/render.svg" width="102" alt="Render"/>
+  <img src="./assets/skills/cloudinary.svg" width="102" alt="Cloudinary"/>
+</p>
 
 ---
 
@@ -238,60 +120,18 @@ Replace '#YOUR_YOUTUBE_VIDEO_URL_HERE' below with your actual YouTube introducti
   <i>Technologies and tools I am currently exploring and learning.</i>
 </p>
 
-<table>
-<tr>
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python"/><br>
-<b>Python</b><br>
-<sub>(Intermediate)</sub>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy"/><br>
-<b>NumPy</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas"/><br>
-<b>Pandas</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib"/><br>
-<b>Matplotlib</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Seaborn"/><br>
-<b>Seaborn</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://cdn.simpleicons.org/mysql" width="42" height="42" alt="SQL"/><br>
-<b>SQL</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" width="42" height="42" alt="Statistics"/><br>
-<b>Statistics</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="42" height="42" alt="Machine Learning"/><br>
-<b>Machine Learning</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://cdn.simpleicons.org/microsoftexcel" width="42" height="42" alt="Excel"/><br>
-<b>Excel</b>
-</td>
-
-<td align="center" width="110">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="42" height="42" alt="Jupyter Notebook"/><br>
-<b>Jupyter Notebook</b>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/skills/python.svg" width="102" alt="Python (Intermediate)"/>
+  <img src="./assets/skills/numpy.svg" width="102" alt="NumPy"/>
+  <img src="./assets/skills/pandas.svg" width="102" alt="Pandas"/>
+  <img src="./assets/skills/matplotlib.svg" width="102" alt="Matplotlib"/>
+  <img src="./assets/skills/seaborn.svg" width="102" alt="Seaborn"/>
+  <img src="./assets/skills/sql.svg" width="102" alt="SQL"/>
+  <img src="./assets/skills/statistics.svg" width="102" alt="Statistics"/>
+  <img src="./assets/skills/ml.svg" width="102" alt="Machine Learning"/>
+  <img src="./assets/skills/excel.svg" width="102" alt="Excel"/>
+  <img src="./assets/skills/jupyter.svg" width="102" alt="Jupyter Notebook"/>
+</p>
 
 ---
 
