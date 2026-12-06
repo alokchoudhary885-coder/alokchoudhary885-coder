@@ -12,18 +12,28 @@
   </a>
 </p>
 
-<!-- QUICK ACTION BUTTONS -->
+<!-- 3D ANIMATED SOCIAL & QUICK ACTION ORBS -->
 <p align="center">
-  <a href="https://alokchoudhary.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio-alokchoudhary.vercel.app-D4AF37?style=for-the-badge&logo=vercel&logoColor=08080D&labelColor=08080D" alt="Live Portfolio" />
+  <a href="https://alokchoudhary.vercel.app" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/portfolio.gif" width="66" height="66" alt="Portfolio" />
   </a>
-  &nbsp;
-  <a href="https://github.com/alokchoudhary885-coder" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-alokchoudhary885--coder-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=08080D" alt="GitHub" />
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3B2LhI9DXGRS6%2BU9jCwhvLnQ%3D%3D" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/linkedin.gif" width="66" height="66" alt="LinkedIn" />
   </a>
-  &nbsp;
-  <a href="mailto:alokchoudhary.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-alokchoudhary.dev%40gmail.com-D4AF37?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=08080D" alt="Email" />
+  &nbsp;&nbsp;
+  <!-- Replace href with your Instagram profile URL when ready -->
+  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/instagram.gif" width="66" height="66" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;
+  <!-- Replace href with your X (Twitter) profile URL when ready -->
+  <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/twitter.gif" width="66" height="66" alt="X (Twitter)" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:alokchoudhary885@gmail.com">
+    <img src="./assets/socials/email.gif" width="66" height="66" alt="Email" />
   </a>
 </p>
 
@@ -162,11 +172,31 @@
 
 ---
 
-### 📫 Connect With Me
+### 🌐 Socials
 
-- 📧 Email: **[alokchoudhary.dev@gmail.com](mailto:alokchoudhary.dev@gmail.com)**
-- 🌐 Website: **[alokchoudhary.vercel.app](https://alokchoudhary.vercel.app)**
-- 🐙 GitHub: **[@alokchoudhary885-coder](https://github.com/alokchoudhary885-coder)**
+<p align="center">
+  <a href="https://alokchoudhary.vercel.app" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/portfolio.gif" width="66" height="66" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3B2LhI9DXGRS6%2BU9jCwhvLnQ%3D%3D" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/linkedin.gif" width="66" height="66" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <!-- Replace href with your Instagram profile URL when ready -->
+  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/instagram.gif" width="66" height="66" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;
+  <!-- Replace href with your X (Twitter) profile URL when ready -->
+  <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/socials/twitter.gif" width="66" height="66" alt="X (Twitter)" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:alokchoudhary885@gmail.com">
+    <img src="./assets/socials/email.gif" width="66" height="66" alt="Email" />
+  </a>
+</p>
 
 <br>
 
